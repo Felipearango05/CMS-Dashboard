@@ -7492,19 +7492,196 @@ tr:hover td{background:#E6F4F7!important}
         <div class="sec-desc">Charges, collections, and balance &mdash; Nov 2026.</div>
       </div>
       <div class="sub-nav">
-        <div class="sub-tab active" onclick="showSub('sb-billing','',this)">Billing</div>
-        <div class="sub-tab" onclick="showSub('sb-collections','',this)">Collections</div>
-        <div class="sub-tab" onclick="showSub('sb-balance','',this)">Balance</div>
+        <div class="sub-tab active" onclick="showSub('sb-billing','billing',this)">Billing</div>
+        <div class="sub-tab" onclick="showSub('sb-collections','collections',this)">Collections</div>
+        <div class="sub-tab" onclick="showSub('sb-balance','balance',this)">Balance</div>
       </div>
       <div id="sb-billing-nov">
-        <div class="empty-state" style="margin-top:40px">
-          <div class="empty-icon">&#128203;</div>
-          <div class="empty-title">Billing Nov 2026 &mdash; Pendiente</div>
-          <div class="empty-sub">Mes en curso. Datos al cierre de mes.</div>
+        <div class="kpi-grid">
+          <div class="kpi blue"><div class="kpi-lbl">Current Month</div><div class="kpi-val">$5.22M</div><div class="kpi-foot"><span class="badge up">&uarr; +2.3%</span><span class="kpi-vs">vs. Oct 2026</span></div><div class="spark"><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:83%"></div><div class="spark-bar" style="height:84%"></div><div class="spark-bar" style="height:85%"></div><div class="spark-bar" style="height:87%"></div></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Prior Month (Oct 2026)</div><div class="kpi-val">$5.10M</div><div class="kpi-foot"><span class="kpi-vs">Oct 2026</span></div><div class="spark"><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:83%"></div><div class="spark-bar" style="height:84%"></div><div class="spark-bar" style="height:85%"></div><div class="spark-bar" style="height:85%"></div></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">YTD 2026 (Ene&ndash;Nov)</div><div class="kpi-val">$56.23M</div><div class="kpi-foot"><span class="badge up">&uarr; 11 meses</span></div><div class="spark"><div class="spark-bar" style="height:64%"></div><div class="spark-bar" style="height:73%"></div><div class="spark-bar" style="height:82%"></div><div class="spark-bar" style="height:91%"></div><div class="spark-bar" style="height:100%"></div></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Prior Year (Nov 2025)</div><div class="kpi-val"><span class="empty">&mdash;</span></div><div class="kpi-foot"><span class="badge empty">No data</span></div><div class="spark"><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:100%"></div></div></div>
+        </div>
+        <div class="div-row"><span class="div-lbl">Period Comparison</span><div class="div-rule"></div></div>
+        <div class="table-wrap"><table>
+          <thead>
+            <tr class="cg-row"><th></th><th class="cur">Current</th><th colspan="3">2026 Comparison</th><th class="sep" colspan="2">Prior Year</th></tr>
+            <tr><th>Metric</th><th class="cur">Nov 2026</th><th>Oct 2026</th><th>MoM &Delta;</th><th>YTD 2026</th><th class="sep">Nov 2025</th><th>YTD 2025</th></tr>
+          </thead>
+          <tbody>
+            <tr class="rb"><td>Billing (Charges)</td><td class="cur">$5,217,158</td><td>$5,099,436</td><td class="dp">&uarr; +2.3%</td><td>$56,231,311</td><td class="sep na">&mdash;</td><td class="na">&mdash;</td></tr>
+          </tbody>
+        </table></div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(40,153,170,.06);border-radius:4px;border-left:3px solid var(--blue);font-size:12px;color:var(--t2)">
+          <strong>Nota:</strong> Incluye <strong>CMS + ZEN</strong> (sleep lab). Charges filtrado por <em>ServiceYrMo = Nov 2026</em>. Fuente: Pivot CMS Noviembre + Pivot ZEN Noviembre (data cruda del cach&eacute;). El YTD se recalcula con este pivote, por eso incluye posteos tard&iacute;os de meses anteriores.
         </div>
       </div>
-      <div id="sb-collections-nov" hidden><div class="empty-state" style="margin-top:40px"><div class="empty-title">Collections Nov 2026 &mdash; Pendiente</div></div></div>
-      <div id="sb-balance-nov" hidden><div class="empty-state" style="margin-top:40px"><div class="empty-title">Balance Nov 2026 &mdash; Pendiente</div></div></div>
+      <div id="sb-collections-nov" hidden>
+        <div class="kpi-grid">
+          <div class="kpi green"><div class="kpi-lbl">Current Month</div><div class="kpi-val">$1.12M</div><div class="kpi-foot"><span class="badge down">&darr; &minus;15.5%</span><span class="kpi-vs">vs. Oct 2026</span></div><div class="spark"><div class="spark-bar" style="height:85%"></div><div class="spark-bar" style="height:82%"></div><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:85%"></div><div class="spark-bar" style="height:71%"></div></div></div>
+          <div class="kpi green"><div class="kpi-lbl">Prior Month (Oct 2026)</div><div class="kpi-val">$1.33M</div><div class="kpi-foot"><span class="kpi-vs">Oct 2026</span></div><div class="spark"><div class="spark-bar" style="height:85%"></div><div class="spark-bar" style="height:82%"></div><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:85%"></div><div class="spark-bar" style="height:85%"></div></div></div>
+          <div class="kpi green"><div class="kpi-lbl">YTD 2026 (Ene&ndash;Nov)</div><div class="kpi-val">$13.51M</div><div class="kpi-foot"><span class="badge up">&uarr; 11 meses</span></div><div class="spark"><div class="spark-bar" style="height:60%"></div><div class="spark-bar" style="height:70%"></div><div class="spark-bar" style="height:82%"></div><div class="spark-bar" style="height:92%"></div><div class="spark-bar" style="height:100%"></div></div></div>
+          <div class="kpi violet"><div class="kpi-lbl">Collection Rate</div><div class="kpi-val">21.5%</div><div class="kpi-foot"><span class="badge dn">&darr; &minus;4.5 pp</span><span class="kpi-vs">vs. Oct 2026</span></div><div class="spark"><div class="spark-bar" style="height:71%"></div><div class="spark-bar" style="height:82%"></div><div class="spark-bar" style="height:100%"></div><div class="spark-bar" style="height:83%"></div><div class="spark-bar" style="height:69%"></div></div></div>
+        </div>
+        <div class="div-row"><span class="div-lbl">Period Comparison</span><div class="div-rule"></div></div>
+        <div class="table-wrap"><table>
+          <thead>
+            <tr class="cg-row"><th></th><th class="cur">Current</th><th colspan="3">2026 Comparison</th><th class="sep" colspan="2">Prior Year</th></tr>
+            <tr><th>Metric</th><th class="cur">Nov 2026</th><th>Oct 2026</th><th>MoM &Delta;</th><th>YTD 2026</th><th class="sep">Nov 2025</th><th>YTD 2025</th></tr>
+          </thead>
+          <tbody>
+            <tr class="rg"><td>Collections (Payments)</td><td class="cur">$1,123,273</td><td>$1,328,642</td><td class="dn">&darr; &minus;15.5%</td><td>$13,505,154</td><td class="sep na">&mdash;</td><td class="na">&mdash;</td></tr>
+            <tr class="rv"><td>Collection Rate</td><td class="cur">21.5%</td><td>26.1%</td><td class="dn">&darr; &minus;4.5 pp</td><td>24.0%</td><td class="sep na">&mdash;</td><td class="na">&mdash;</td></tr>
+          </tbody>
+        </table></div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(61,170,130,.06);border-radius:4px;border-left:3px solid var(--green);font-size:12px;color:var(--t2)">
+          <strong>Nota metodol&oacute;gica:</strong> Incluye <strong>CMS + ZEN</strong>. Collections filtrado por <em>PostYrMo = Nov 2026</em> (pagos posteados en noviembre, sin importar mes de servicio). Collection Rate = Collections / Charges del mes. Noviembre tuvo 3 d&iacute;as cerrados (Thanksgiving, 26&ndash;28 nov). Fuente: Pivot CMS + ZEN Noviembre.
+        </div>
+      </div>
+      <div id="sb-balance-nov" hidden>
+        <div class="kpi-grid" style="margin-bottom:20px">
+          <div class="kpi blue">
+            <div class="kpi-lbl">Balance Neto &mdash; 30 de noviembre 2026</div>
+            <div class="kpi-val">$5,552,738</div>
+            <div class="kpi-foot"><span class="badge up">&uarr; +21.1%</span><span class="kpi-vs">vs. $4,584,072 en Oct</span></div>
+          </div>
+          <div class="kpi amber">
+            <div class="kpi-lbl">Balance Cr&iacute;tico (+90 d&iacute;as)</div>
+            <div class="kpi-val">$653,894</div>
+            <div class="kpi-foot"><span class="badge up">11.8% del total</span><span class="kpi-vs">vs. 13.3% en Oct</span></div>
+          </div>
+          <div class="kpi green">
+            <div class="kpi-lbl">Balance Corriente (0&ndash;30 d&iacute;as)</div>
+            <div class="kpi-val">$3,984,202</div>
+            <div class="kpi-foot"><span class="badge up">71.8% del total</span></div>
+          </div>
+        </div>
+        <div class="div-row"><span class="div-lbl">Aging de Balance &mdash; AR por Antig&uuml;edad</span><div class="div-rule"></div><span style="font-size:11px;color:var(--t3)">Fecha de referencia: 30 de noviembre 2026</span></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div class="table-wrap" style="padding:18px 20px">
+            <div style="margin-bottom:16px;font-size:12px;color:var(--t3)">Balance neto por tramo &mdash; % del total</div>
+            <div class="pl-bars" style="gap:14px">
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                  <span style="font-size:13px;color:var(--t1);font-weight:600">0-30 d&iacute;as</span>
+                  <span style="font-size:12px;color:var(--t3)">Nov 2026</span>
+                </div>
+                <div class="pl-bar-track" style="height:14px"><div class="pl-bar-fill" style="width:71.8%;background:#3DAA82"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:3px">
+                  <span style="font-size:12px;font-weight:600;color:#3DAA82">$3,984,202</span>
+                  <span style="font-size:12px;color:var(--t3)">71.8% del total</span>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                  <span style="font-size:13px;color:var(--t1);font-weight:600">30-60 d&iacute;as</span>
+                  <span style="font-size:12px;color:var(--t3)">Oct 2026</span>
+                </div>
+                <div class="pl-bar-track" style="height:14px"><div class="pl-bar-fill" style="width:13.9%;background:#3DAA82"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:3px">
+                  <span style="font-size:12px;font-weight:600;color:#3DAA82">$771,271</span>
+                  <span style="font-size:12px;color:var(--t3)">13.9% del total</span>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                  <span style="font-size:13px;color:var(--t1);font-weight:600">60-90 d&iacute;as</span>
+                  <span style="font-size:12px;color:var(--t3)">Sep 2026</span>
+                </div>
+                <div class="pl-bar-track" style="height:14px"><div class="pl-bar-fill" style="width:2.6%;background:#3DAA82"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:3px">
+                  <span style="font-size:12px;font-weight:600;color:#3DAA82">$143,372</span>
+                  <span style="font-size:12px;color:var(--t3)">2.6% del total</span>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                  <span style="font-size:13px;color:var(--t1);font-weight:600">90-120 d&iacute;as</span>
+                  <span style="font-size:12px;color:var(--t3)">Ago 2026</span>
+                </div>
+                <div class="pl-bar-track" style="height:14px"><div class="pl-bar-fill" style="width:2.8%;background:#3DAA82"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:3px">
+                  <span style="font-size:12px;font-weight:600;color:#3DAA82">$156,944</span>
+                  <span style="font-size:12px;color:var(--t3)">2.8% del total</span>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                  <span style="font-size:13px;color:var(--t1);font-weight:600">120-180 d&iacute;as</span>
+                  <span style="font-size:12px;color:var(--t3)">Jun-Jul 2026</span>
+                </div>
+                <div class="pl-bar-track" style="height:14px"><div class="pl-bar-fill" style="width:3.9%;background:#3DAA82"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:3px">
+                  <span style="font-size:12px;font-weight:600;color:#3DAA82">$214,055</span>
+                  <span style="font-size:12px;color:var(--t3)">3.9% del total</span>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                  <span style="font-size:13px;color:var(--t1);font-weight:600">+180 d&iacute;as</span>
+                  <span style="font-size:12px;color:var(--t3)">Pre-Jun 2026</span>
+                </div>
+                <div class="pl-bar-track" style="height:14px"><div class="pl-bar-fill" style="width:5.1%;background:#3DAA82"></div></div>
+                <div style="display:flex;justify-content:space-between;margin-top:3px">
+                  <span style="font-size:12px;font-weight:600;color:#3DAA82">$282,896</span>
+                  <span style="font-size:12px;color:var(--t3)">5.1% del total</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap" style="padding:16px 20px">
+            <div class="div-row" style="margin-bottom:10px"><span class="div-lbl">AR Neto por Aseguradora</span><div class="div-rule"></div></div>
+            <div style="overflow-x:auto"><table>
+              <thead>
+                <tr><th>Payer</th><th class="cur">Neto</th><th>0-30d</th><th>30-60d</th><th>60-90d</th><th>90-120d</th><th>120-180d</th><th>+180d</th><th>Cobro Esp.</th></tr>
+              </thead>
+              <tbody>
+                <tr class="rg"><td>PCP</td><td class="cur">$1,474,936</td><td>$1,199,494</td><td>$210,845</td><td>$604</td><td>-$602</td><td>$62,862</td><td>$1,733</td><td style="color:var(--green)">$324,486</td></tr>
+                <tr class="rg"><td>Commercial</td><td class="cur">$1,332,721</td><td>$959,246</td><td>$326,966</td><td>$69,342</td><td>-$1,974</td><td>$9,106</td><td>-$29,965</td><td style="color:var(--green)">$293,199</td></tr>
+                <tr class="rg"><td>PATIENT</td><td class="cur">$670,452</td><td>$22,473</td><td>$95,705</td><td>$49,846</td><td>$76,475</td><td>$104,212</td><td>$321,741</td><td style="color:var(--green)">$147,499</td></tr>
+                <tr class="rg"><td>Humana</td><td class="cur">$615,582</td><td>$635,481</td><td>-$251</td><td>$1,477</td><td>-$635</td><td>-$9,755</td><td>-$10,735</td><td style="color:var(--green)">$135,428</td></tr>
+                <tr class="rg"><td>Oscar</td><td class="cur">$511,695</td><td>$521,926</td><td>$34,586</td><td>-$5,738</td><td>-$1,307</td><td>-$16,356</td><td>-$21,416</td><td style="color:var(--green)">$112,573</td></tr>
+                <tr class="rg"><td>United</td><td class="cur">$323,754</td><td>$264,751</td><td>$12,114</td><td>-$1,535</td><td>$66,293</td><td>-$1,595</td><td>-$16,272</td><td style="color:var(--green)">$71,226</td></tr>
+                <tr class="rg"><td>Medicare</td><td class="cur">$161,918</td><td>$138,624</td><td>$5,250</td><td>$2,586</td><td>$1,780</td><td>$2,408</td><td>$11,270</td><td style="color:var(--green)">$35,622</td></tr>
+                <tr class="rg"><td>Workers Comp</td><td class="cur">$151,015</td><td>$35,947</td><td>$48,646</td><td>$7,642</td><td>$13,397</td><td>$14,908</td><td>$30,475</td><td style="color:var(--green)">$33,223</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+        </div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(40,153,170,.06);border-radius:4px;border-left:3px solid var(--blue);font-size:12px;color:var(--t2)">
+          <strong>Metodolog&iacute;a:</strong> Balance neto = suma del campo Balance de los registros de <em>cargo</em> (RecordType C), agrupado por mes de servicio (aging). Misma f&oacute;rmula que agosto&ndash;octubre, validada reproduciendo los $4,584,072 exactos de octubre con su pivote. Incluye CMS + ZEN. Cobro Esp. = Neto &times; 22% (tasa esperada). Fuente: Pivot CMS + ZEN Noviembre (cach&eacute;).
+        </div>
+      </div><!-- /sb-balance-nov -->
+    
+      <!-- BREAKDOWN PANEL OCT -->
+      <div class="breakdown" id="breakdown-panel-nov" hidden>
+        <div class="bd-header">
+          <div class="bd-title">Breakdown &mdash; <em id="bd-metric-label-nov">Billing</em></div>
+          <div class="bd-spacer"></div>
+          <div class="toggle-group" id="dim-toggle-nov">
+            <div class="tgl on" onclick="setDim11('by_modality',this)">By Modality</div>
+            <div class="tgl" onclick="setDim11('by_payer',this)">By Payer</div>
+          </div>
+          <div class="toggle-group" id="period-toggle-nov">
+            <div class="tgl on" onclick="setPeriod11('current',this)">Nov 2026</div>
+            <div class="tgl" onclick="setPeriod11('ytd',this)">YTD 2026</div>
+          </div>
+          <div class="toggle-group metric-group" id="metric-toggle-nov">
+            <div class="tgl on-b" onclick="setMetric11('billing',this)">Billing</div>
+            <div class="tgl" onclick="setMetric11('collections',this)">Collections</div>
+            <div class="tgl" onclick="setMetric11('balance',this)">Balance</div>
+          </div>
+        </div>
+        <div class="bar-chart" id="bd-bars-nov"></div>
+        <div class="dt-wrap"><table id="bd-table-nov">
+          <thead><tr>
+            <th style="text-align:left">Name</th>
+            <th>Billing</th><th>Collections</th><th>Balance</th><th>Rate</th>
+          </tr></thead>
+          <tbody id="bd-tbody-nov"></tbody>
+        </table></div>
+      </div>
     </div><!-- /billing-nov -->
 
     <!-- OPERATIVOS SEP -->
@@ -7521,11 +7698,272 @@ tr:hover td{background:#E6F4F7!important}
         <div class="sub-tab op-tab" onclick="showOpSub('op-kpis',this)">KPIs</div>
         <div class="sub-tab op-tab" onclick="showOpSub('op-comerciales',this)">Comerciales y Top 200</div>
       </div>
-      <div id="op-procs-nov"><div class="empty-state" style="margin-top:40px"><div class="empty-icon">&#128203;</div><div class="empty-title">Procedimientos Nov 2026 &mdash; Pendiente</div><div class="empty-sub">Mes en curso.</div></div></div>
-      <div id="op-referrals-nov" hidden><div class="empty-state" style="margin-top:40px"><div class="empty-title">Top Referrals Nov &mdash; Pendiente</div></div></div>
-      <div id="op-rev-nov" hidden><div class="empty-state" style="margin-top:40px"><div class="empty-title">Revenue Nov &mdash; Pendiente</div></div></div>
-      <div id="op-kpis-nov" hidden><div class="empty-state" style="margin-top:40px"><div class="empty-title">KPIs Nov &mdash; Pendiente</div></div></div>
-      <div id="op-comerciales-nov" hidden><div class="empty-state" style="margin-top:40px"><div class="empty-title">Comerciales Nov &mdash; Pendiente</div></div></div>
+      <div id="op-procs-nov">
+        <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:20px">
+          <div class="kpi blue"><div class="kpi-lbl">Budget Noviembre 2026</div><div class="kpi-val">5,194</div><div class="kpi-foot"><span class="badge">Procedimientos presupuestados</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Procedimientos Noviembre 2026</div><div class="kpi-val">4,564</div><div class="kpi-foot"><span class="badge dn">vs 5,332 en Octubre 2026 (&minus;14.4%)</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Cumplimiento Presupuesto</div><div class="kpi-val">87.9%</div><div class="kpi-foot"><span class="badge dn">4,564 de 5,194 procs</span></div></div>
+        </div>
+        <div class="div-row"><span class="div-lbl">Procedimientos por Modalidad &mdash; Noviembre 2026</span><div class="div-rule"></div></div>
+        <div class="table-wrap">
+          <table class="data-tbl">
+            <thead><tr>
+              <th style="text-align:left">Modalidad</th>
+              <th class="cur">Nov 2026</th>
+              <th>Oct 2026</th>
+              <th>PPTO Nov</th>
+              <th class="sep">Nov 2025</th>
+              <th>&Delta;% vs Mes Ant.</th>
+              <th>% del PPTO</th>
+              <th>&Delta;% vs A&ntilde;o Ant.</th>
+            </tr></thead>
+            <tbody>
+              <tr class="grp-row" style="background:rgba(40,153,170,.07)"><td colspan="8" style="text-align:left;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)">Specialized</td></tr>
+              <tr><td>CP</td><td class="cur">174</td><td>190</td><td>198</td><td class="sep">190</td><td class="dn">-8.4%</td><td class="dn">87.9%</td><td class="dn">-8.4%</td></tr>
+              <tr><td>PT</td><td class="cur">50</td><td>59</td><td>66</td><td class="sep">50</td><td class="dn">-15.3%</td><td class="dn">76.2%</td><td class="dp">+0.0%</td></tr>
+              <tr><td>AMYLOID</td><td class="cur">15</td><td>11</td><td class="na">&mdash;</td><td class="sep">&mdash;</td><td class="dp">+36.4%</td><td class="na">&mdash;</td><td class="na">&mdash;</td></tr>
+              <tr><td>PSMA</td><td class="cur">23</td><td>12</td><td>8</td><td class="sep">&mdash;</td><td class="dp">+91.7%</td><td class="dp">302.6%</td><td class="na">&mdash;</td></tr>
+              <tr style="font-weight:600;background:var(--bg2)"><td>Subtotal Specialized</td><td class="cur">262</td><td>272</td><td>271</td><td class="sep">240</td><td class="dn">-3.7%</td><td class="dn">96.6%</td><td class="dp">+9.2%</td></tr>
+              <tr class="grp-row" style="background:rgba(40,153,170,.07)"><td colspan="8" style="text-align:left;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)">High Imaging</td></tr>
+              <tr><td>CT</td><td class="cur">489</td><td>605</td><td>462</td><td class="sep">490</td><td class="dn">-19.2%</td><td class="dp">105.8%</td><td class="dn">-0.2%</td></tr>
+              <tr><td>MG</td><td class="cur">565</td><td>658</td><td>638</td><td class="sep">574</td><td class="dn">-14.1%</td><td class="dn">88.6%</td><td class="dn">-1.6%</td></tr>
+              <tr><td>MRI</td><td class="cur">498</td><td>681</td><td>570</td><td class="sep">446</td><td class="dn">-26.9%</td><td class="dn">87.3%</td><td class="dp">+11.7%</td></tr>
+              <tr><td>NCV</td><td class="cur">121</td><td>137</td><td>248</td><td class="sep">152</td><td class="dn">-11.7%</td><td class="dn">48.8%</td><td class="dn">-20.4%</td></tr>
+              <tr><td>NM</td><td class="cur">79</td><td>65</td><td>61</td><td class="sep">122</td><td class="dp">+21.5%</td><td class="dp">129.4%</td><td class="dn">-35.2%</td></tr>
+              <tr><td>SL</td><td class="cur">148</td><td>199</td><td>154</td><td class="sep">98</td><td class="dn">-25.6%</td><td class="dn">96.1%</td><td class="dp">+51.0%</td></tr>
+              <tr style="font-weight:600;background:var(--bg2)"><td>Subtotal High Imaging</td><td class="cur">1,900</td><td>2,345</td><td>2,133</td><td class="sep">1,882</td><td class="dn">-19.0%</td><td class="dn">89.1%</td><td class="dp">+1.0%</td></tr>
+              <tr class="grp-row" style="background:rgba(40,153,170,.07)"><td colspan="8" style="text-align:left;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)">Low Imaging</td></tr>
+              <tr><td>DEXA</td><td class="cur">166</td><td>210</td><td>209</td><td class="sep">160</td><td class="dn">-21.0%</td><td class="dn">79.4%</td><td class="dp">+3.8%</td></tr>
+              <tr><td>EEG</td><td class="cur">11</td><td>10</td><td>12</td><td class="sep">12</td><td class="dp">+10.0%</td><td class="dn">91.7%</td><td class="dn">-8.3%</td></tr>
+              <tr><td>EKG</td><td class="cur">84</td><td>101</td><td>104</td><td class="sep">&mdash;</td><td class="dn">-16.8%</td><td class="dn">80.8%</td><td class="na">&mdash;</td></tr>
+              <tr><td>US</td><td class="cur">1,408</td><td>1,534</td><td>1,540</td><td class="sep">1,268</td><td class="dn">-8.2%</td><td class="dn">91.4%</td><td class="dp">+11.0%</td></tr>
+              <tr><td>XRAY</td><td class="cur">733</td><td>860</td><td>924</td><td class="sep">650</td><td class="dn">-14.8%</td><td class="dn">79.3%</td><td class="dp">+12.8%</td></tr>
+              <tr style="font-weight:600;background:var(--bg2)"><td>Subtotal Low Imaging</td><td class="cur">2,402</td><td>2,715</td><td>2,789</td><td class="sep">2,090</td><td class="dn">-11.5%</td><td class="dn">86.1%</td><td class="dp">+14.9%</td></tr>
+              <tr style="font-weight:700;border-top:2px solid var(--bd)"><td>TOTAL</td><td class="cur">4,564</td><td>5,332</td><td>5,194</td><td class="sep">4,212</td><td class="dn">-14.4%</td><td class="dn">87.9%</td><td class="dp">+8.4%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(224,160,60,.08);border-radius:4px;border-left:3px solid var(--amber);font-size:12px;color:var(--t2)">
+          <strong>NCV deduplicado.</strong> El RIS saca una fila por procedimiento, no por visita; aqu&iacute; NCV est&aacute; colapsado a una fila por paciente + estudio + fecha en las tres columnas: <strong>Nov 2026 = 121</strong> (196 antes de deduplicar), <strong>Oct 2026 = 137</strong>, <strong>Nov 2025 = 152</strong>. Cortes&iacute;as fuera (pagador COURTESY). <strong>Thanksgiving:</strong> cerrado 26&ndash;28 nov (sin estudios): 22 d&iacute;as operativos vs 27 en octubre; 207 vs 197 estudios por d&iacute;a operativo.
+        </div>
+        <div class="div-row" style="margin-top:26px"><span class="div-lbl">Acumulado YTD 2026 (Ene&ndash;Nov)</span><div class="div-rule"></div></div>
+        <div class="table-wrap">
+          <table class="data-tbl">
+            <thead><tr>
+              <th style="text-align:left">Modalidad</th>
+              <th class="cur">YTD 2026</th>
+              <th>PPTO YTD 2026</th>
+              <th class="sep">YTD 2025</th>
+              <th>% del PPTO</th>
+              <th>Var 26 vs 25</th>
+            </tr></thead>
+            <tbody>
+              <tr class="grp-row" style="background:rgba(40,153,170,.07)"><td colspan="6" style="text-align:left;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)">Specialized</td></tr>
+              <tr><td>CP</td><td class="cur">2,327</td><td>2,503</td><td class="sep">2,181</td><td class="dn">93.0%</td><td class="dp">+7%</td></tr>
+              <tr><td>PT</td><td class="cur">801</td><td>735</td><td class="sep">486</td><td class="dp">108.9%</td><td class="dp">+65%</td></tr>
+              <tr style="font-weight:600;background:var(--bg2)"><td>Subtotal Specialized</td><td class="cur">3,128</td><td>3,238</td><td class="sep">2,667</td><td class="dn">96.6%</td><td class="dp">+17%</td></tr>
+              <tr class="grp-row" style="background:rgba(40,153,170,.07)"><td colspan="6" style="text-align:left;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)">High Imaging</td></tr>
+              <tr><td>CT</td><td class="cur">5,711</td><td>5,711</td><td class="sep">5,136</td><td class="dp">100.0%</td><td class="dp">+11%</td></tr>
+              <tr><td>MG</td><td class="cur">6,138</td><td>7,886</td><td class="sep">7,215</td><td class="dn">77.8%</td><td class="dn">-15%</td></tr>
+              <tr><td>MRI</td><td class="cur">6,529</td><td>4,185</td><td class="sep">5,912</td><td class="dp">156.0%</td><td class="dp">+10%</td></tr>
+              <tr><td>NCV *</td><td class="cur">2,816</td><td>2,802</td><td class="sep">2,569</td><td class="dp">100.5%</td><td class="dp">+10%</td></tr>
+              <tr><td>NM</td><td class="cur">714</td><td>797</td><td class="sep">1,788</td><td class="dn">89.6%</td><td class="dn">-60%</td></tr>
+              <tr><td>SL</td><td class="cur">1,910</td><td>2,034</td><td class="sep">1,782</td><td class="dn">93.9%</td><td class="dp">+7%</td></tr>
+              <tr style="font-weight:600;background:var(--bg2)"><td>Subtotal High Imaging</td><td class="cur">23,818</td><td>23,415</td><td class="sep">24,402</td><td class="dp">101.7%</td><td class="dn">-2%</td></tr>
+              <tr class="grp-row" style="background:rgba(40,153,170,.07)"><td colspan="6" style="text-align:left;font-weight:600;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)">Low Imaging</td></tr>
+              <tr><td>DEXA</td><td class="cur">2,171</td><td>2,371</td><td class="sep">1,917</td><td class="dn">91.6%</td><td class="dp">+13%</td></tr>
+              <tr><td>EEG</td><td class="cur">83</td><td>167</td><td class="sep">122</td><td class="dn">49.7%</td><td class="dn">-32%</td></tr>
+              <tr><td>EKG</td><td class="cur">1,003</td><td>1,358</td><td class="sep">&mdash;</td><td class="dn">73.9%</td><td class="na">&mdash;</td></tr>
+              <tr><td>US</td><td class="cur">15,306</td><td>18,685</td><td class="sep">16,133</td><td class="dn">81.9%</td><td class="dn">-5%</td></tr>
+              <tr><td>XRAY</td><td class="cur">8,699</td><td>11,290</td><td class="sep">9,227</td><td class="dn">77.1%</td><td class="dn">-6%</td></tr>
+              <tr style="font-weight:600;background:var(--bg2)"><td>Subtotal Low Imaging</td><td class="cur">27,262</td><td>33,871</td><td class="sep">27,399</td><td class="dn">80.5%</td><td class="dn">-1%</td></tr>
+              <tr style="font-weight:700;border-top:2px solid var(--bd)"><td>TOTAL</td><td class="cur">54,208</td><td>60,525</td><td class="sep">54,468</td><td class="dn">89.6%</td><td class="dn">-0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(40,153,170,.06);border-radius:4px;border-left:3px solid var(--blue);font-size:12px;color:var(--t2)">
+          <strong>Fuente:</strong> Revisi&oacute;n Mensual CMS Noviembre (slides 2 y 3). RIS filtrado a <em>Complete + TechComplete + Patient in Exam</em>. Incluye 58 Calcium Score en el periodo; 105 referidos vinieron de Las Mercedes.<br>
+          <strong>*</strong> YTD = Ene&ndash;Oct (deck de octubre) + Noviembre. El YTD de NCV sigue <em>sin</em> deduplicar: Ene&ndash;Oct no se ha reexpresado (faltan los RIS de enero, febrero, mayo y julio).
+        </div>
+      </div>
+      <!-- /op-procs-nov -->
+      <div id="op-referrals-nov" hidden>
+        <div class="div-row"><span class="div-lbl">Top 20 M&eacute;dicos Referidores &mdash; Noviembre 2026</span><div class="div-rule"></div></div>
+        <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:16px">
+          <div class="kpi blue"><div class="kpi-lbl">Total Procedimientos Noviembre</div><div class="kpi-val">4,564</div><div class="kpi-foot"><span class="badge">RIS Complete + TechComplete + Patient in Exam</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">M&eacute;dicos Referidores</div><div class="kpi-val">1,234</div><div class="kpi-foot"><span class="badge">Doctores &uacute;nicos</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Top 20 vs Total</div><div class="kpi-val">889</div><div class="kpi-foot"><span class="badge dp">Top 20 = 19.5% del total</span></div></div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-tbl">
+            <thead><tr>
+              <th>#</th>
+              <th style="text-align:left">M&eacute;dico</th>
+              <th>Modalidad Principal</th>
+              <th class="cur">Referidos Nov</th>
+              <th>% del Total</th>
+            </tr></thead>
+            <tbody>
+            <tr class="rb"><td>1</td><td style="text-align:left">Bencomo Ruiz, Rosabel</td><td>US</td><td class="cur">110</td><td>2.4%</td></tr>
+            <tr class="ra"><td>2</td><td style="text-align:left">Hernandez, Oscar</td><td>US</td><td class="cur">79</td><td>1.7%</td></tr>
+            <tr class="rb"><td>3</td><td style="text-align:left">Aguiar, Oricel</td><td>XRAY</td><td class="cur">78</td><td>1.7%</td></tr>
+            <tr class="ra"><td>4</td><td style="text-align:left">Diego, Joaquin</td><td>CP</td><td class="cur">71</td><td>1.6%</td></tr>
+            <tr class="rb"><td>5</td><td style="text-align:left">Almaguer, Katia</td><td>US</td><td class="cur">69</td><td>1.5%</td></tr>
+            <tr class="ra"><td>6</td><td style="text-align:left">Molina, Noel</td><td>US</td><td class="cur">49</td><td>1.1%</td></tr>
+            <tr class="rb"><td>7</td><td style="text-align:left">Cespedes, Edgardo</td><td>CP</td><td class="cur">48</td><td>1.1%</td></tr>
+            <tr class="ra"><td>8</td><td style="text-align:left">Hernandez Alfonso, Sandro</td><td>US</td><td class="cur">39</td><td>0.9%</td></tr>
+            <tr class="rb"><td>9</td><td style="text-align:left">Mariscal, Liuska</td><td>US</td><td class="cur">36</td><td>0.8%</td></tr>
+            <tr class="ra"><td>10</td><td style="text-align:left">De La Cruz, Alejandro</td><td>US</td><td class="cur">34</td><td>0.7%</td></tr>
+            <tr class="rb"><td>11</td><td style="text-align:left">Salvant, Alix</td><td>US</td><td class="cur">34</td><td>0.7%</td></tr>
+            <tr class="ra"><td>12</td><td style="text-align:left">Otero, Juan</td><td>XRAY</td><td class="cur">31</td><td>0.7%</td></tr>
+            <tr class="rb"><td>13</td><td style="text-align:left">Pardo, Alfredo</td><td>US</td><td class="cur">30</td><td>0.7%</td></tr>
+            <tr class="ra"><td>14</td><td style="text-align:left">Alonso, Roselia</td><td>US</td><td class="cur">29</td><td>0.6%</td></tr>
+            <tr class="rb"><td>15</td><td style="text-align:left">Bello, Lliliam</td><td>US</td><td class="cur">27</td><td>0.6%</td></tr>
+            <tr class="ra"><td>16</td><td style="text-align:left">Hernandez, Manuel</td><td>SL</td><td class="cur">26</td><td>0.6%</td></tr>
+            <tr class="rb"><td>17</td><td style="text-align:left">Oramas Mingo, Suez</td><td>MRI</td><td class="cur">25</td><td>0.5%</td></tr>
+            <tr class="ra"><td>18</td><td style="text-align:left">Pelayo, Enrique</td><td>MG</td><td class="cur">25</td><td>0.5%</td></tr>
+            <tr class="rb"><td>19</td><td style="text-align:left">Rodriguez, Mara</td><td>US</td><td class="cur">25</td><td>0.5%</td></tr>
+            <tr class="ra"><td>20</td><td style="text-align:left">Andrade, Gladys</td><td>XRAY</td><td class="cur">24</td><td>0.5%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(40,153,170,.06);border-radius:4px;border-left:3px solid var(--blue);font-size:12px;color:var(--t2)">
+          <strong>Fuente:</strong> RIS Appointment Details de noviembre 2026, misma base del deck (estados v&aacute;lidos, sin cortes&iacute;as, NCV deduplicado); el deck no trae este corte. Modalidad principal = la de mayor volumen de ese m&eacute;dico en el mes.
+        </div>
+      </div>
+      <!-- /op-referrals-nov -->
+      <div id="op-rev-nov" hidden>
+        <div class="div-row"><span class="div-lbl">Revenue y Contribuci&oacute;n por Modalidad &mdash; Noviembre 2026</span><div class="div-rule"></div></div>
+        <p style="font-family:var(--sans);font-size:11px;color:var(--t3);margin:-4px 0 12px">Revenue estimado = Reembolso promedio 2026 &times; Procedimientos Noviembre. Margen y reembolso reusados de Junio 2026, iguales a los de los tabs de Agosto a Octubre. PSMA y AMYLOID contabilizados dentro de PT (Onco PET). NCV con el conteo deduplicado (121).</p>
+        <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:16px">
+          <div class="kpi green"><div class="kpi-lbl">Revenue Estimado Noviembre</div><div class="kpi-val">$1.03M</div><div class="kpi-foot"><span class="badge down">&darr; &minus;11.3%</span><span class="kpi-vs">vs $1.16M en Octubre</span></div></div>
+          <div class="kpi green"><div class="kpi-lbl">Contribuci&oacute;n Total Noviembre</div><div class="kpi-val">$470,315</div><div class="kpi-foot"><span class="badge">Margen ponderado: 45.6%</span></div></div>
+          <div class="kpi green"><div class="kpi-lbl">Mayor Contribuci&oacute;n: CP</div><div class="kpi-val">$148,809</div><div class="kpi-foot"><span class="badge dp">31.6% del total</span></div></div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-tbl">
+            <thead><tr>
+              <th style="text-align:left">Modalidad</th><th>Tipo</th><th>Procs</th><th>Avg Reimb.</th>
+              <th class="cur">Revenue</th><th class="cur">% Total</th>
+              <th class="sep">Contribuci&oacute;n</th><th>Margen</th>
+            </tr></thead>
+            <tbody>
+              <tr style="background:var(--bg2);font-weight:600"><td colspan="8" style="text-align:left;padding-left:8px;font-size:11px;letter-spacing:.04em;color:var(--t2)">SPECIALIZED</td></tr>
+              <tr><td style="text-align:left">CP</td><td>Specialized</td><td>174</td><td>$2,215.60</td><td class="cur">$385,514</td><td class="cur">37.4%</td><td class="sep dp">$148,809</td><td class="dp">38.6%</td></tr>
+              <tr><td style="text-align:left">PT</td><td>Specialized</td><td>88</td><td>$1,152.17</td><td class="cur">$101,391</td><td class="cur">9.8%</td><td class="sep dp">$67,729</td><td class="dp">66.8%</td></tr>
+              <tr style="font-style:italic;color:var(--t2)"><td style="text-align:left">Subtotal</td><td></td><td>262</td><td></td><td class="cur">$486,905</td><td class="cur">47.2%</td><td class="sep">$216,538</td><td>44.5%</td></tr>
+              <tr style="background:var(--bg2);font-weight:600"><td colspan="8" style="text-align:left;padding-left:8px;font-size:11px;letter-spacing:.04em;color:var(--t2)">HIGH IMAGING</td></tr>
+              <tr><td style="text-align:left">MRI</td><td>High Imaging</td><td>498</td><td>$199.60</td><td class="cur">$99,401</td><td class="cur">9.6%</td><td class="sep dp">$47,017</td><td class="dp">47.3%</td></tr>
+              <tr><td style="text-align:left">MG</td><td>High Imaging</td><td>565</td><td>$130.63</td><td class="cur">$73,806</td><td class="cur">7.2%</td><td class="sep dp">$38,231</td><td class="dp">51.8%</td></tr>
+              <tr><td style="text-align:left">NCV</td><td>High Imaging</td><td>121</td><td>$374.10</td><td class="cur">$45,266</td><td class="cur">4.4%</td><td class="sep dp">$31,958</td><td class="dp">70.6%</td></tr>
+              <tr><td style="text-align:left">CT</td><td>High Imaging</td><td>489</td><td>$130.01</td><td class="cur">$63,575</td><td class="cur">6.2%</td><td class="sep dp">$28,354</td><td class="dp">44.6%</td></tr>
+              <tr><td style="text-align:left">SL</td><td>High Imaging</td><td>148</td><td>$429.30</td><td class="cur">$63,536</td><td class="cur">6.2%</td><td class="sep dp">$24,779</td><td class="dp">39.0%</td></tr>
+              <tr><td style="text-align:left">NM</td><td>High Imaging</td><td>79</td><td>$439.52</td><td class="cur">$34,722</td><td class="cur">3.4%</td><td class="sep dp">$19,722</td><td class="dp">56.8%</td></tr>
+              <tr style="font-style:italic;color:var(--t2)"><td style="text-align:left">Subtotal</td><td></td><td>1,900</td><td></td><td class="cur">$380,306</td><td class="cur">36.9%</td><td class="sep">$190,062</td><td>50.0%</td></tr>
+              <tr style="background:var(--bg2);font-weight:600"><td colspan="8" style="text-align:left;padding-left:8px;font-size:11px;letter-spacing:.04em;color:var(--t2)">LOW IMAGING</td></tr>
+              <tr><td style="text-align:left">US</td><td>Low Imaging</td><td>1,408</td><td>$92.59</td><td class="cur">$130,367</td><td class="cur">12.6%</td><td class="sep dp">$58,535</td><td class="dp">44.9%</td></tr>
+              <tr><td style="text-align:left">XRAY</td><td>Low Imaging</td><td>733</td><td>$30.10</td><td class="cur">$22,063</td><td class="cur">2.1%</td><td class="sep dp">$3,729</td><td class="dp">16.9%</td></tr>
+              <tr><td style="text-align:left">EEG</td><td>Low Imaging</td><td>11</td><td>$282.97</td><td class="cur">$3,113</td><td class="cur">0.3%</td><td class="sep dp">$1,572</td><td class="dp">50.5%</td></tr>
+              <tr><td style="text-align:left">EKG</td><td>Low Imaging</td><td>84</td><td>$32.91</td><td class="cur">$2,764</td><td class="cur">0.3%</td><td class="sep dp">$749</td><td class="dp">27.1%</td></tr>
+              <tr><td style="text-align:left">DEXA</td><td>Low Imaging</td><td>166</td><td>$30.77</td><td class="cur">$5,108</td><td class="cur">0.5%</td><td class="sep dn">-$868</td><td class="dn">-17.0%</td></tr>
+              <tr style="font-style:italic;color:var(--t2)"><td style="text-align:left">Subtotal</td><td></td><td>2,402</td><td></td><td class="cur">$163,415</td><td class="cur">15.9%</td><td class="sep">$63,716</td><td>39.0%</td></tr>
+              <tr style="font-weight:700;border-top:2px solid var(--bd)"><td style="text-align:left">TOTAL</td><td></td><td>4,564</td><td></td><td class="cur">$1,030,627</td><td class="cur">100%</td><td class="sep dp">$470,315</td><td class="dp">45.6%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(224,160,60,.08);border-radius:4px;border-left:3px solid var(--amber);font-size:12px;color:var(--t2)">
+          <strong>Es una estimaci&oacute;n, no lo facturado.</strong> Usa precios promedio fijos de junio 2026, as&iacute; que todo el movimiento contra octubre viene del <em>volumen y mix</em> de procedimientos, no de cambios de tarifa ni de pagador. Los charges reales de noviembre van en Billing (Pivot CMS + ZEN Noviembre). <strong>DEXA sigue con margen negativo</strong> (&minus;17.0%): 166 procedimientos que restan contribuci&oacute;n.
+        </div>
+      </div>
+      <!-- /op-rev-nov -->
+      <div id="op-kpis-nov" hidden>
+        <div class="kpi-grid kpi-grid-3" style="grid-template-columns:repeat(4,1fr)">
+          <div class="kpi blue"><div class="kpi-lbl">No Show Rate Noviembre</div><div class="kpi-val">4%</div><div class="kpi-foot"><span class="badge dp">baja vs Octubre 5% &mdash; Grand Total</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Wait Time Promedio</div><div class="kpi-val">53</div><div class="kpi-foot"><span class="badge dn">sube vs Octubre 50.1 min</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Reading Time Promedio</div><div class="kpi-val">1.7</div><div class="kpi-foot"><span class="badge dn">sube vs Octubre 1.6 d&iacute;as</span></div></div>
+          <div class="kpi blue"><div class="kpi-lbl">Tech Complete Rate</div><div class="kpi-val">1%</div><div class="kpi-foot"><span class="badge dp">62 procs &mdash; Grand Total (Oct: 3%, 161)</span></div></div>
+        </div>
+        <div class="div-row" style="margin-top:8px"><span class="div-lbl">Indicadores Operacionales por Modalidad &mdash; Noviembre 2026</span><div class="div-rule"></div></div>
+        <p style="font-family:var(--sans);font-size:11px;color:var(--t3);margin:-4px 0 12px">No Show Rate = Total No Shows / (Scheduled &minus; Cancelled). Tech Complete solo incluye procedimientos hasta el 28 de noviembre.</p>
+        <div class="table-wrap"><table style="font-variant-numeric:tabular-nums">
+          <thead>
+            <tr>
+              <th style="text-align:left">Modalidad</th>
+              <th>No Show<br>Oct</th>
+              <th class="cur">No Show<br>Nov</th>
+              <th>Wait Time<br>(min)</th>
+              <th>Delay Time<br>(min)</th>
+              <th>Exam Duration<br>(min)</th>
+              <th>Reading Time<br>(d&iacute;as)</th>
+              <th>Tech Complete</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td style="text-align:left">CP</td><td>2%</td><td class="cur dn">4%</td><td>72</td><td>54</td><td>23</td><td>2.2</td><td>4% (12)</td></tr>
+            <tr><td style="text-align:left">CT</td><td>4%</td><td class="cur dp">3%</td><td>15</td><td>-9</td><td>2</td><td>1.7</td><td>2% (7)</td></tr>
+            <tr><td style="text-align:left">DEXA</td><td>6%</td><td class="cur dp">0%</td><td>65</td><td>35</td><td>0</td><td>0.8</td><td>0% (0)</td></tr>
+            <tr><td style="text-align:left">EKG</td><td>4%</td><td class="cur dn">5%</td><td>34</td><td>8</td><td>33</td><td>2.6</td><td>0% (0)</td></tr>
+            <tr><td style="text-align:left">MG</td><td>6%</td><td class="cur dn">8%</td><td>31</td><td>11</td><td>22</td><td>1.6</td><td>1% (3)</td></tr>
+            <tr><td style="text-align:left">MRI</td><td>3%</td><td class="cur dp">2%</td><td>86</td><td>70</td><td>33</td><td>1.3</td><td>0% (0)</td></tr>
+            <tr><td style="text-align:left">NCV</td><td>0%</td><td class="cur dn">7%</td><td>103</td><td>67</td><td>0</td><td>8.1</td><td>13% (13)</td></tr>
+            <tr><td style="text-align:left">NM</td><td>6%</td><td class="cur dp">1%</td><td>69</td><td>46</td><td>154</td><td>1.7</td><td>0% (0)</td></tr>
+            <tr><td style="text-align:left">PT</td><td>0%</td><td class="cur dn">1%</td><td>48</td><td>-14</td><td>146</td><td>1.9</td><td>9% (7)</td></tr>
+            <tr><td style="text-align:left">SL</td><td>5%</td><td class="cur dn">7%</td><td class="na">&mdash;</td><td class="na">&mdash;</td><td class="na">&mdash;</td><td>3.9</td><td>1% (1)</td></tr>
+            <tr><td style="text-align:left">US</td><td>7%</td><td class="cur dp">5%</td><td>61</td><td>33</td><td>158</td><td>1.2</td><td>1% (19)</td></tr>
+            <tr><td style="text-align:left">XRAY</td><td>3%</td><td class="cur dp">0%</td><td>44</td><td>-8</td><td>23</td><td>0.5</td><td>0% (0)</td></tr>
+            <tr style="font-weight:700;border-top:2px solid var(--bd)"><td style="text-align:left">Grand Total</td><td>5%</td><td class="cur">4%</td><td>53</td><td>23</td><td>74</td><td>1.7</td><td>1% (62)</td></tr>
+          </tbody>
+        </table></div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(40,153,170,.06);border-radius:4px;border-left:3px solid var(--blue);font-size:12px;color:var(--t2)">
+          <strong>Fuente:</strong> Revisi&oacute;n Mensual CMS Noviembre (slide 4). SL no reporta wait/delay/duraci&oacute;n. <strong>NCV</strong> sigue con el peor reading time (8.1 d&iacute;as) y la mayor tasa de tech complete sin cerrar (13%, 13 procs), aunque baja desde 25% en octubre; <strong>SL</strong> baja de 22% a 1%. El no show sube en NCV (0%&rarr;7%) y MG (6%&rarr;8%), y baja en DEXA (6%&rarr;0%), NM (6%&rarr;1%) y XRAY (3%&rarr;0%).
+        </div>
+      </div>
+      <!-- /op-kpis-nov -->
+      <div id="op-comerciales-nov" hidden>
+        <div class="kpi-grid kpi-grid-3">
+          <div class="kpi amber"><div class="kpi-lbl">Doctores Activos Nov &mdash; Sin PET</div><div class="kpi-val">142</div><div class="kpi-foot"><span class="badge">de 163 asignados</span></div></div>
+          <div class="kpi amber"><div class="kpi-lbl">Referrals Nov &mdash; Sin PET</div><div class="kpi-val">1,926</div><div class="kpi-foot"><span class="badge dn">vs 2,473 en Oct &mdash; &minus;22.1%</span></div></div>
+          <div class="kpi amber"><div class="kpi-lbl">Referrals Nov &mdash; PET</div><div class="kpi-val">222</div><div class="kpi-foot"><span class="badge dn">vs 229 en Oct &mdash; &minus;3.1%</span></div></div>
+        </div>
+        <div class="div-row"><span class="div-lbl">Top 200 Sin PET &mdash; Referrals por Responsable</span><div class="div-rule"></div></div>
+        <div class="table-wrap"><table style="font-variant-numeric:tabular-nums">
+          <thead><tr>
+            <th style="text-align:left;min-width:100px">Responsable</th>
+            <th># Doctores<br>Asignados</th>
+            <th class="cur"># Doctores que<br>Refirieron Nov</th>
+            <th>Referrals<br>Oct 2026</th>
+            <th class="cur">Referrals<br>Nov 2026</th>
+            <th>Variaci&oacute;n<br>Nov vs Oct</th>
+          </tr></thead>
+          <tbody>
+            <tr><td style="text-align:left">Gerardo</td><td>99</td><td class="cur">94</td><td>1,819</td><td class="cur">1,381</td><td class="dn">-24.1%</td></tr>
+            <tr><td style="text-align:left">Manuel</td><td>30</td><td class="cur">28</td><td>260</td><td class="cur">216</td><td class="dn">-16.9%</td></tr>
+            <tr><td style="text-align:left">Alex</td><td>7</td><td class="cur">6</td><td>350</td><td class="cur">277</td><td class="dn">-20.9%</td></tr>
+            <tr><td style="text-align:left">Leonora</td><td>27</td><td class="cur">14</td><td>44</td><td class="cur">52</td><td class="dp">+18.2%</td></tr>
+            <tr style="font-weight:600;border-top:2px solid var(--bd)"><td style="text-align:left">Total</td><td>163</td><td class="cur">142</td><td>2,473</td><td class="cur">1,926</td><td class="dn">-22.1%</td></tr>
+          </tbody>
+        </table></div>
+        <div class="div-row" style="margin-top:24px"><span class="div-lbl">Top 26 PET &mdash; Referrals por Responsable</span><div class="div-rule"></div></div>
+        <div class="table-wrap"><table style="font-variant-numeric:tabular-nums">
+          <thead><tr>
+            <th style="text-align:left;min-width:100px">Responsable</th>
+            <th># Doctores<br>Asignados</th>
+            <th class="cur"># Doctores que<br>Refirieron Nov</th>
+            <th>Referrals<br>Oct 2026</th>
+            <th class="cur">Referrals<br>Nov 2026</th>
+            <th>Variaci&oacute;n<br>Nov vs Oct</th>
+          </tr></thead>
+          <tbody>
+            <tr><td style="text-align:left">Alex</td><td>11</td><td class="cur">10</td><td>215</td><td class="cur">207</td><td class="dn">-3.7%</td></tr>
+            <tr><td style="text-align:left">Leonora</td><td>15</td><td class="cur">5</td><td>14</td><td class="cur">15</td><td class="dp">+7.1%</td></tr>
+            <tr style="font-weight:600;border-top:2px solid var(--bd)"><td style="text-align:left">Total</td><td>26</td><td class="cur">15</td><td>229</td><td class="cur">222</td><td class="dn">-3.1%</td></tr>
+          </tbody>
+        </table></div>
+        <div style="margin-top:10px;padding:8px 12px;background:rgba(224,160,60,.08);border-radius:4px;border-left:3px solid var(--amber);font-size:12px;color:var(--t2)">
+          <strong>Ojo:</strong> reparto vigente al 3 de diciembre de 2026 (slides 11 y 12 del deck). Manuel reemplaza a Luis; Gerardo y Manuel cuentan todas las modalidades de sus cuentas (Bencomo como una cuenta). Alex y Leonora: roster Top 200; Alex suma LEON (por pagador) e INTEGRUM. El deck reexpres&oacute; octubre sobre ese reparto, as&iacute; que la columna Oct aqu&iacute; (2,473 sin PET / 229 PET) no coincide con el tab de Octubre (2,428 / 253). La comparaci&oacute;n Nov vs Oct s&iacute; es v&aacute;lida: las dos columnas usan el mismo reparto.
+        </div>
+      </div>
+      <!-- /op-comerciales-nov -->
     </div><!-- /operativos-nov -->
 
     <!-- ADMIN SEP -->
@@ -8446,7 +8884,8 @@ const DD_jul = {"current": {"by_modality": [{"name": "PET", "billing": 4156954, 
 const DD_aug = {"current": {"by_modality": [{"name": "PET", "billing": 3151338, "collections": 654758, "balance": 2411191, "rate": 20.8}, {"name": "MRI", "billing": 367511, "collections": 112061, "balance": 225020, "rate": 30.5}, {"name": "US", "billing": 362598, "collections": 121820, "balance": 209826, "rate": 33.6}, {"name": "MG", "billing": 273740, "collections": 75063, "balance": 145625, "rate": 27.4}, {"name": "SL", "billing": 236234, "collections": 63399, "balance": 173038, "rate": 26.8}, {"name": "CT", "billing": 211734, "collections": 61293, "balance": 132889, "rate": 28.9}, {"name": "NCV", "billing": 113132, "collections": 75650, "balance": 87332, "rate": 66.9}, {"name": "NM", "billing": 108142, "collections": 28319, "balance": 72438, "rate": 26.2}, {"name": "XRAY", "billing": 85837, "collections": 33550, "balance": 56680, "rate": 39.1}, {"name": "MRA", "billing": 19950, "collections": 3395, "balance": 15970, "rate": 17.0}, {"name": "DEXA", "billing": 16971, "collections": 5546, "balance": 9475, "rate": 32.7}, {"name": "EEG", "billing": 6152, "collections": 1277, "balance": 3747, "rate": 20.8}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 778217, "collections": 150779, "balance": 369071, "rate": 19.4}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 534136, "collections": 109061, "balance": 457897, "rate": 20.4}, {"name": "HUMANA", "billing": 484204, "collections": 104040, "balance": 272440, "rate": 21.5}, {"name": "MEDICARE-PART B", "billing": 404001, "collections": 94920, "balance": 297638, "rate": 23.5}, {"name": "PREFERRED CARE NETWORK", "billing": 386292, "collections": 100114, "balance": 381625, "rate": 25.9}, {"name": "BCBS OF FLORIDA", "billing": 283352, "collections": 84187, "balance": 127288, "rate": 29.7}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 262618, "collections": 21452, "balance": 213124, "rate": 8.2}, {"name": "Solis Health Plans", "billing": 214848, "collections": 43223, "balance": 214808, "rate": 20.1}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 198179, "collections": 13125, "balance": 177357, "rate": 6.6}, {"name": "UNITED HEALTH CARE", "billing": 180342, "collections": 40676, "balance": 159144, "rate": 22.6}, {"name": "PREFERRED CARE PARTNERS", "billing": 147297, "collections": 38262, "balance": 145521, "rate": 26.0}, {"name": "AETNA", "billing": 141686, "collections": 28399, "balance": 44205, "rate": 20.0}, {"name": "CAREPLUS", "billing": 135417, "collections": 27453, "balance": 102081, "rate": 20.3}, {"name": "MEDSOLUTIONS", "billing": 90452, "collections": 26753, "balance": 46606, "rate": 29.6}, {"name": "LEON MEDICAL CENTER", "billing": 86440, "collections": 61637, "balance": 73227, "rate": 71.3}]}, "ytd": {"by_modality": [{"name": "PET", "billing": 27326924, "collections": 5182905, "balance": 5330309, "rate": 19.0}, {"name": "US", "billing": 2770552, "collections": 907653, "balance": 313976, "rate": 32.8}, {"name": "MRI", "billing": 2745426, "collections": 852529, "balance": 362277, "rate": 31.1}, {"name": "MG", "billing": 2180055, "collections": 571158, "balance": 166838, "rate": 26.2}, {"name": "SL", "billing": 1606073, "collections": 451360, "balance": 261470, "rate": 28.1}, {"name": "CT", "billing": 1489668, "collections": 451162, "balance": 237501, "rate": 30.3}, {"name": "NCV", "billing": 1134609, "collections": 412105, "balance": 119074, "rate": 36.3}, {"name": "XRAY", "billing": 672123, "collections": 254817, "balance": 67950, "rate": 37.9}, {"name": "NM", "billing": 671293, "collections": 185778, "balance": 106825, "rate": 27.7}, {"name": "MRA", "billing": 139040, "collections": 33307, "balance": 25056, "rate": 24.0}, {"name": "DEXA", "billing": 138829, "collections": 47995, "balance": 4996, "rate": 34.6}, {"name": "EEG", "billing": 42187, "collections": 11264, "balance": 8599, "rate": 26.7}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 5974775, "collections": 1094468, "balance": 340671, "rate": 18.3}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 4231084, "collections": 839347, "balance": 836754, "rate": 19.8}, {"name": "HUMANA", "billing": 4045586, "collections": 751290, "balance": 283838, "rate": 18.6}, {"name": "PREFERRED CARE NETWORK", "billing": 3870610, "collections": 801987, "balance": 526288, "rate": 20.7}, {"name": "BCBS OF FLORIDA", "billing": 2764287, "collections": 634913, "balance": 91186, "rate": 23.0}, {"name": "MEDICARE-PART B", "billing": 2754615, "collections": 763024, "balance": 361964, "rate": 27.7}, {"name": "LEON MEDICAL CENTER", "billing": 2619363, "collections": 326797, "balance": 1581723, "rate": 12.5}, {"name": "Solis Health Plans", "billing": 1783277, "collections": 262360, "balance": 818862, "rate": 14.7}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 1676940, "collections": 255590, "balance": 470145, "rate": 15.2}, {"name": "PREFERRED CARE PARTNERS", "billing": 1630054, "collections": 331568, "balance": 211815, "rate": 20.3}, {"name": "UNITED HEALTH CARE", "billing": 1461004, "collections": 365457, "balance": 186208, "rate": 25.0}, {"name": "CAREPLUS", "billing": 1265548, "collections": 197658, "balance": 106340, "rate": 15.6}, {"name": "AETNA", "billing": 1053355, "collections": 152538, "balance": 52525, "rate": 14.5}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 781921, "collections": 129717, "balance": 189986, "rate": 16.6}, {"name": "SIMPLY an Anthem Company MCR  MCD", "billing": 706730, "collections": 128748, "balance": 93975, "rate": 18.2}]}};
 const DD_sep = {"current": {"by_modality": [{"name": "PET", "billing": 3191067, "collections": 914693, "balance": 2258658, "rate": 28.7}, {"name": "MRI", "billing": 384572, "collections": 125209, "balance": 218233, "rate": 32.6}, {"name": "US", "billing": 376818, "collections": 117357, "balance": 220145, "rate": 31.1}, {"name": "MG", "billing": 262390, "collections": 72106, "balance": 140136, "rate": 27.5}, {"name": "SL", "billing": 251425, "collections": 98095, "balance": 191503, "rate": 39.0}, {"name": "CT", "billing": 200468, "collections": 81019, "balance": 117744, "rate": 40.4}, {"name": "NCV", "billing": 146928, "collections": 49486, "balance": 100411, "rate": 33.7}, {"name": "NM", "billing": 106699, "collections": 35141, "balance": 63186, "rate": 32.9}, {"name": "XRAY", "billing": 53756, "collections": 21431, "balance": 28481, "rate": 39.9}, {"name": "MRA", "billing": 23146, "collections": 5253, "balance": 15113, "rate": 22.7}, {"name": "DEXA", "billing": 21038, "collections": 4716, "balance": 15267, "rate": 22.4}, {"name": "EEG", "billing": 6560, "collections": 1789, "balance": 4280, "rate": 27.3}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 951949, "collections": 153449, "balance": 452130, "rate": 16.1}, {"name": "HUMANA", "billing": 626271, "collections": 110934, "balance": 302576, "rate": 17.7}, {"name": "PREFERRED CARE NETWORK", "billing": 511576, "collections": 103785, "balance": 505651, "rate": 20.3}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 506762, "collections": 104403, "balance": 459305, "rate": 20.6}, {"name": "MEDICARE-PART B", "billing": 307850, "collections": 114088, "balance": 212359, "rate": 37.1}, {"name": "BCBS OF FLORIDA", "billing": 268475, "collections": 67325, "balance": 141242, "rate": 25.1}, {"name": "Solis Health Plans", "billing": 267549, "collections": 183083, "balance": 247357, "rate": 68.4}, {"name": "UNITED HEALTH CARE", "billing": 216526, "collections": 60379, "balance": 116234, "rate": 27.9}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 192772, "collections": 48333, "balance": 146444, "rate": 25.1}, {"name": "AETNA", "billing": 131072, "collections": 14419, "balance": 81933, "rate": 11.0}, {"name": "PREFERRED CARE PARTNERS", "billing": 119529, "collections": 33623, "balance": 118424, "rate": 28.1}, {"name": "SIMPLY an Anthem Company MCR  MCD", "billing": 114477, "collections": 24427, "balance": 36269, "rate": 21.3}, {"name": "LEON MEDICAL CENTER", "billing": 100260, "collections": 188788, "balance": 81078, "rate": 188.3}, {"name": "CAREPLUS", "billing": 87369, "collections": 27215, "balance": 21848, "rate": 31.1}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 80153, "collections": 39309, "balance": 29087, "rate": 49.0}]}, "ytd": {"by_modality": [{"name": "PET", "billing": 30471510, "collections": 6123818, "balance": 3091943, "rate": 20.1}, {"name": "US", "billing": 3147635, "collections": 1035311, "balance": 324064, "rate": 32.9}, {"name": "MRI", "billing": 3130627, "collections": 986526, "balance": 326359, "rate": 31.5}, {"name": "MG", "billing": 2442445, "collections": 644909, "balance": 153308, "rate": 26.4}, {"name": "SL", "billing": 2116518, "collections": 629753, "balance": 257394, "rate": 29.8}, {"name": "CT", "billing": 1690736, "collections": 538979, "balance": 195541, "rate": 31.9}, {"name": "NCV", "billing": 1282803, "collections": 463649, "balance": 126753, "rate": 36.1}, {"name": "NM", "billing": 775282, "collections": 222858, "balance": 87405, "rate": 28.7}, {"name": "XRAY", "billing": 474753, "collections": 199913, "balance": 21045, "rate": 42.1}, {"name": "MRA", "billing": 162186, "collections": 38396, "balance": 22054, "rate": 23.7}, {"name": "DEXA", "billing": 159867, "collections": 53292, "balance": 9386, "rate": 33.3}, {"name": "EEG", "billing": 48747, "collections": 13265, "balance": 9089, "rate": 27.2}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 6924207, "collections": 1247917, "balance": 424640, "rate": 18.0}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 4688262, "collections": 943750, "balance": 804991, "rate": 20.1}, {"name": "HUMANA", "billing": 4669401, "collections": 862224, "balance": 299963, "rate": 18.5}, {"name": "PREFERRED CARE NETWORK", "billing": 4383506, "collections": 905772, "balance": 586522, "rate": 20.7}, {"name": "MEDICARE-PART B", "billing": 3084848, "collections": 877112, "balance": 302232, "rate": 28.4}, {"name": "BCBS OF FLORIDA", "billing": 3041981, "collections": 702238, "balance": 100853, "rate": 23.1}, {"name": "LEON MEDICAL CENTER", "billing": 2720256, "collections": 515585, "balance": 85596, "rate": 19.0}, {"name": "Solis Health Plans", "billing": 2051065, "collections": 445443, "balance": 289400, "rate": 21.7}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 1870183, "collections": 341551, "balance": 200242, "rate": 18.3}, {"name": "PREFERRED CARE PARTNERS", "billing": 1749583, "collections": 365191, "balance": 184525, "rate": 20.9}, {"name": "UNITED HEALTH CARE", "billing": 1676804, "collections": 425836, "balance": 172395, "rate": 25.4}, {"name": "CAREPLUS", "billing": 1353343, "collections": 224874, "balance": 20737, "rate": 16.6}, {"name": "AETNA", "billing": 1184427, "collections": 166957, "balance": 89695, "rate": 14.1}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 862048, "collections": 169026, "balance": 41417, "rate": 19.6}, {"name": "SIMPLY an Anthem Company MCR  MCD", "billing": 804549, "collections": 153175, "balance": 56474, "rate": 19.0}]}};
 const DD_oct = {"current": {"by_modality": [{"name": "PET", "billing": 3144923, "collections": 703227, "balance": 2361929, "rate": 22.4}, {"name": "MRI", "billing": 411870, "collections": 122833, "balance": 231643, "rate": 29.8}, {"name": "US", "billing": 398507, "collections": 119911, "balance": 241075, "rate": 30.1}, {"name": "MG", "billing": 307105, "collections": 75592, "balance": 171027, "rate": 24.6}, {"name": "SL", "billing": 270750, "collections": 89909, "balance": 205334, "rate": 33.2}, {"name": "CT", "billing": 222026, "collections": 60714, "balance": 126251, "rate": 27.3}, {"name": "NCV", "billing": 121297, "collections": 51007, "balance": 86590, "rate": 42.1}, {"name": "NM", "billing": 94602, "collections": 30587, "balance": 54724, "rate": 32.3}, {"name": "XRAY", "billing": 60619, "collections": 22541, "balance": 31920, "rate": 37.2}, {"name": "DEXA", "billing": 35509, "collections": 7118, "balance": 26288, "rate": 20.0}, {"name": "MRA", "billing": 24546, "collections": 4630, "balance": 17776, "rate": 18.9}, {"name": "EEG", "billing": 7682, "collections": 3122, "balance": 3627, "rate": 40.6}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 952015, "collections": 210091, "balance": 457597, "rate": 22.1}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 646745, "collections": 164123, "balance": 477728, "rate": 25.4}, {"name": "PREFERRED CARE NETWORK", "billing": 448472, "collections": 92268, "balance": 444133, "rate": 20.6}, {"name": "BCBS OF FLORIDA", "billing": 354432, "collections": 64610, "balance": 205808, "rate": 18.2}, {"name": "MEDICARE-PART B", "billing": 307175, "collections": 87343, "balance": 201048, "rate": 28.4}, {"name": "HUMANA", "billing": 262451, "collections": 98446, "balance": 98485, "rate": 37.5}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 222128, "collections": 24306, "balance": 221918, "rate": 10.9}, {"name": "Solis Health Plans", "billing": 206776, "collections": 57193, "balance": 206656, "rate": 27.7}, {"name": "UNITED HEALTH CARE", "billing": 198290, "collections": 54346, "balance": 115974, "rate": 27.4}, {"name": "PREFERRED CARE PARTNERS", "billing": 197828, "collections": 34770, "balance": 195756, "rate": 17.6}, {"name": "MEDSOLUTIONS", "billing": 154922, "collections": 20012, "balance": 123832, "rate": 12.9}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 144104, "collections": 12677, "balance": 111780, "rate": 8.8}, {"name": "AETNA", "billing": 138286, "collections": 22082, "balance": 79285, "rate": 16.0}, {"name": "CAREPLUS", "billing": 118051, "collections": 26561, "balance": 34489, "rate": 22.5}, {"name": "SIMPLY an Anthem Company MCR  MCD", "billing": 101496, "collections": 6300, "balance": 85740, "rate": 6.2}]}, "ytd": {"by_modality": [{"name": "PET", "billing": 33623583, "collections": 6841642, "balance": 2806267, "rate": 20.3}, {"name": "US", "billing": 3545754, "collections": 1164338, "balance": 356913, "rate": 32.8}, {"name": "MRI", "billing": 3542997, "collections": 1117031, "balance": 346291, "rate": 31.5}, {"name": "MG", "billing": 2749750, "collections": 720624, "balance": 182259, "rate": 26.2}, {"name": "SL", "billing": 2395381, "collections": 721750, "balance": 270588, "rate": 30.1}, {"name": "CT", "billing": 1913048, "collections": 608706, "balance": 213985, "rate": 31.8}, {"name": "NCV", "billing": 1405509, "collections": 515028, "balance": 105734, "rate": 36.6}, {"name": "NM", "billing": 869884, "collections": 256012, "balance": 81992, "rate": 29.4}, {"name": "XRAY", "billing": 535432, "collections": 224678, "balance": 23049, "rate": 42.0}, {"name": "DEXA", "billing": 195376, "collections": 61270, "balance": 22156, "rate": 31.4}, {"name": "MRA", "billing": 186732, "collections": 44295, "balance": 27633, "rate": 23.7}, {"name": "EEG", "billing": 56429, "collections": 16388, "balance": 7241, "rate": 29.0}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 7878422, "collections": 1458008, "balance": 417961, "rate": 18.5}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 5340790, "collections": 1107874, "balance": 554787, "rate": 20.7}, {"name": "HUMANA", "billing": 4933557, "collections": 960669, "balance": 94311, "rate": 19.5}, {"name": "PREFERRED CARE NETWORK", "billing": 4831978, "collections": 1002887, "balance": 503273, "rate": 20.8}, {"name": "BCBS OF FLORIDA", "billing": 3396661, "collections": 766848, "balance": 187229, "rate": 22.6}, {"name": "MEDICARE-PART B", "billing": 3391152, "collections": 964455, "balance": 337970, "rate": 28.4}, {"name": "LEON MEDICAL CENTER", "billing": 2807315, "collections": 553680, "balance": 66631, "rate": 19.7}, {"name": "Solis Health Plans", "billing": 2256822, "collections": 502636, "balance": 209326, "rate": 22.3}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 2092311, "collections": 365857, "balance": 313836, "rate": 17.5}, {"name": "PREFERRED CARE PARTNERS", "billing": 1948043, "collections": 403393, "balance": 216770, "rate": 20.7}, {"name": "UNITED HEALTH CARE", "billing": 1875477, "collections": 480182, "balance": 153704, "rate": 25.6}, {"name": "CAREPLUS", "billing": 1471394, "collections": 251434, "balance": 32051, "rate": 17.1}, {"name": "AETNA", "billing": 1321744, "collections": 189039, "balance": 73316, "rate": 14.3}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 1006152, "collections": 181703, "balance": 129301, "rate": 18.1}, {"name": "SIMPLY an Anthem Company MCR  MCD", "billing": 906115, "collections": 159476, "balance": 124655, "rate": 17.6}]}};
-const DD_MAP = {'': DD, '-apr': DD_apr, '-jun': DD_jun, '-jul': DD_jul, '-aug': DD_aug, '-sep': DD_sep, '-oct': DD_oct};
+const DD_nov = {"current": {"by_modality": [{"name": "PET", "billing": 3561755, "collections": 507510, "balance": 3012996, "rate": 14.2}, {"name": "US", "billing": 360963, "collections": 125439, "balance": 212605, "rate": 34.8}, {"name": "MRI", "billing": 317079, "collections": 100669, "balance": 203232, "rate": 31.7}, {"name": "MG", "billing": 288725, "collections": 88909, "balance": 143360, "rate": 30.8}, {"name": "SL", "billing": 198971, "collections": 92380, "balance": 152688, "rate": 46.4}, {"name": "CT", "billing": 180161, "collections": 58443, "balance": 104183, "rate": 32.4}, {"name": "NCV", "billing": 109511, "collections": 45634, "balance": 75029, "rate": 41.7}, {"name": "NM", "billing": 99703, "collections": 33750, "balance": 54603, "rate": 33.9}, {"name": "XRAY", "billing": 51438, "collections": 22935, "balance": 24852, "rate": 44.6}, {"name": "DEXA", "billing": 28046, "collections": 8935, "balance": 18219, "rate": 31.9}, {"name": "MRA", "billing": 13206, "collections": 4378, "balance": 7217, "rate": 33.2}, {"name": "EEG", "billing": 7599, "collections": 1613, "balance": 7599, "rate": 21.2}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 936771, "collections": 230793, "balance": 516693, "rate": 24.6}, {"name": "HUMANA", "billing": 738923, "collections": 47806, "balance": 635091, "rate": 6.5}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 582997, "collections": 100042, "balance": 522966, "rate": 17.2}, {"name": "PREFERRED CARE NETWORK", "billing": 504417, "collections": 50891, "balance": 496014, "rate": 10.1}, {"name": "BCBS OF FLORIDA", "billing": 284442, "collections": 90072, "balance": 125876, "rate": 31.7}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 213191, "collections": 19488, "balance": 173413, "rate": 9.1}, {"name": "UNITED HEALTH CARE", "billing": 200919, "collections": 39916, "balance": 143589, "rate": 19.9}, {"name": "MEDICARE-PART B", "billing": 194368, "collections": 71591, "balance": 137467, "rate": 36.8}, {"name": "PREFERRED CARE PARTNERS", "billing": 190327, "collections": 21100, "balance": 188871, "rate": 11.1}, {"name": "Solis Health Plans", "billing": 175478, "collections": 33245, "balance": 175282, "rate": 18.9}, {"name": "CAREPLUS", "billing": 154025, "collections": 13538, "balance": 90857, "rate": 8.8}, {"name": "MEDSOLUTIONS", "billing": 153796, "collections": 19529, "balance": 141241, "rate": 12.7}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 128355, "collections": 30873, "balance": 127161, "rate": 24.1}, {"name": "AETNA", "billing": 94634, "collections": 21507, "balance": 53738, "rate": 22.7}, {"name": "LEON MEDICAL CENTER", "billing": 77421, "collections": 30545, "balance": 58762, "rate": 39.5}]}, "ytd": {"by_modality": [{"name": "PET", "billing": 37146521, "collections": 7365006, "balance": 4065213, "rate": 19.8}, {"name": "US", "billing": 3912915, "collections": 1301017, "balance": 351747, "rate": 33.2}, {"name": "MRI", "billing": 3861486, "collections": 1224027, "balance": 345349, "rate": 31.7}, {"name": "MG", "billing": 3041385, "collections": 810035, "balance": 161775, "rate": 26.6}, {"name": "SL", "billing": 2607843, "collections": 817669, "balance": 239555, "rate": 31.4}, {"name": "CT", "billing": 2094851, "collections": 675779, "balance": 200178, "rate": 32.3}, {"name": "NCV", "billing": 1514739, "collections": 561435, "balance": 94776, "rate": 37.1}, {"name": "NM", "billing": 976387, "collections": 291375, "balance": 89842, "rate": 29.8}, {"name": "XRAY", "billing": 587123, "collections": 248936, "balance": 16054, "rate": 42.4}, {"name": "DEXA", "billing": 224094, "collections": 71374, "balance": 19560, "rate": 31.9}, {"name": "MRA", "billing": 199938, "collections": 49019, "balance": 17639, "rate": 24.5}, {"name": "EEG", "billing": 64028, "collections": 18001, "balance": 10956, "rate": 28.1}], "by_payer": [{"name": "OSCAR HEALTH INSURANCE", "billing": 8846700, "collections": 1688801, "balance": 523802, "rate": 19.1}, {"name": "PREFERRED CARE PARTNERS DUAL", "billing": 5925107, "collections": 1207915, "balance": 627098, "rate": 20.4}, {"name": "HUMANA", "billing": 5675370, "collections": 1008475, "balance": 628065, "rate": 17.8}, {"name": "PREFERRED CARE NETWORK", "billing": 5338852, "collections": 1053778, "balance": 787200, "rate": 19.7}, {"name": "BCBS OF FLORIDA", "billing": 3677835, "collections": 856920, "balance": 90719, "rate": 23.3}, {"name": "MEDICARE-PART B", "billing": 3585580, "collections": 1036459, "balance": 276166, "rate": 28.9}, {"name": "LEON MEDICAL CENTER", "billing": 2884103, "collections": 584225, "balance": 62151, "rate": 20.3}, {"name": "Solis Health Plans", "billing": 2383215, "collections": 535881, "balance": 275605, "rate": 22.5}, {"name": "DOCTORS HEALTHCARE PLANS INC.", "billing": 2220743, "collections": 403510, "balance": 253252, "rate": 18.2}, {"name": "PREFERRED CARE PARTNERS", "billing": 2129599, "collections": 424493, "balance": 305180, "rate": 19.9}, {"name": "UNITED HEALTH CARE", "billing": 2077027, "collections": 520590, "balance": 195370, "rate": 25.1}, {"name": "CAREPLUS", "billing": 1626220, "collections": 264972, "balance": 88822, "rate": 16.3}, {"name": "AETNA", "billing": 1415618, "collections": 210546, "balance": 48273, "rate": 14.9}, {"name": "HEALTHSUN HEALTH PLANS INC", "billing": 1219929, "collections": 205720, "balance": 229858, "rate": 16.9}, {"name": "SIMPLY an Anthem Company MCR  MCD", "billing": 974042, "collections": 186404, "balance": 49535, "rate": 19.1}]}};
+const DD_MAP = {'': DD, '-apr': DD_apr, '-jun': DD_jun, '-jul': DD_jul, '-aug': DD_aug, '-sep': DD_sep, '-oct': DD_oct, '-nov': DD_nov};
 
 
 const METRIC_COLOR = {billing:'var(--blue)',collections:'var(--green)',balance:'var(--amber)'};
@@ -8709,6 +9148,33 @@ function setDim10(dim,el) { stateA10.dim=dim; document.querySelectorAll('#dim-to
 function setPeriod10(p,el) { stateA10.period=p; document.querySelectorAll('#period-toggle-oct .tgl').forEach(b=>b.classList.remove('on')); el.classList.add('on'); renderBreakdownA10(); }
 function setMetric10(m,el) { stateA10.metric=m; renderBreakdownA10(); }
 
+let stateA11 = {dim:'by_modality', period:'current', metric:'billing'};
+function renderBreakdownA11() {
+  const data = DD_nov[stateA11.period][stateA11.dim];
+  const m = stateA11.metric;
+  const color = METRIC_COLOR[m];
+  const items = (m !== 'balance') ? data.filter(d => d.billing > 0) : data;
+  const sorted = [...items].sort((a,b) => Math.abs(b[m]) - Math.abs(a[m]));
+  const maxVal = Math.max(...sorted.map(d => Math.abs(d[m])), 1);
+  const barsEl = document.getElementById('bd-bars-nov');
+  if (barsEl) barsEl.innerHTML = sorted.map(d => {
+    const val = d[m], pct = Math.abs(val)/maxVal*100, isNeg = val < 0;
+    return `<div class="bar-row"><div class="bar-name" title="${d.name}">${d.name}</div><div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%;background:${isNeg?'var(--neg)':color};opacity:${isNeg?0.6:1}"></div></div><div class="bar-val">${fmt(val)}</div><div class="bar-rate ${rateClass(d.rate)}">${d.rate>0?d.rate+'%':'\u2014'}</div></div>`;
+  }).join('');
+  const tbody = document.getElementById('bd-tbody-nov');
+  if (tbody) tbody.innerHTML = sorted.map(d => `<tr><td style="font-family:var(--sans);text-align:left;padding-left:12px;color:var(--t2)">${d.name}</td><td>${fmtFull(d.billing)}</td><td>${fmtFull(d.collections)}</td><td style="color:${d.balance<0?'var(--pos)':d.balance>500000?'var(--neg)':'inherit'}">${fmtFull(d.balance)}</td><td><span class="bar-rate ${rateClass(d.rate)}">${d.rate>0?d.rate+'%':'\u2014'}</span></td></tr>`).join('');
+  const lbl = document.getElementById('bd-metric-label-nov');
+  if (lbl) lbl.textContent = METRIC_LABEL[m];
+  document.querySelectorAll('#metric-toggle-nov .tgl').forEach((btn,i) => {
+    btn.classList.remove('on-b','on-g','on-a');
+    const keys=['billing','collections','balance'], cls=['on-b','on-g','on-a'];
+    if (keys[i]===m) btn.classList.add(cls[i]);
+  });
+}
+function setDim11(dim,el) { stateA11.dim=dim; document.querySelectorAll('#dim-toggle-nov .tgl').forEach(b=>b.classList.remove('on')); el.classList.add('on'); renderBreakdownA11(); }
+function setPeriod11(p,el) { stateA11.period=p; document.querySelectorAll('#period-toggle-nov .tgl').forEach(b=>b.classList.remove('on')); el.classList.add('on'); renderBreakdownA11(); }
+function setMetric11(m,el) { stateA11.metric=m; renderBreakdownA11(); }
+
 let center = 'cms';
 let sfx = '-aug';
 let activeCmsSection = 'billing';
@@ -8809,6 +9275,7 @@ function showSub(id, defaultMetric, el) {
       else if (sfx === '-aug') { stateA8.metric = defaultMetric; renderBreakdownA8(); }
       else if (sfx === '-sep') { stateA9.metric = defaultMetric; renderBreakdownA9(); }
       else if (sfx === '-oct') { stateA10.metric = defaultMetric; renderBreakdownA10(); }
+      else if (sfx === '-nov') { stateA11.metric = defaultMetric; renderBreakdownA11(); }
     else { state.metric = defaultMetric; renderBreakdown(); }
   }
   else if (bp) { bp.hidden = true; }
