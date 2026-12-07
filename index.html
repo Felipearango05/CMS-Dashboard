@@ -8329,6 +8329,7 @@ tr:hover td{background:#E6F4F7!important}
           
           
           
+          
           <div class="pl-bar-row"><span class="pl-bar-lbl">US</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:100.0%;background:var(--blue)"></div></div><span class="pl-bar-val">289 <span class="pl-bar-pct">27.6%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">MRI</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:55.0%;background:var(--blue)"></div></div><span class="pl-bar-val">159 <span class="pl-bar-pct">15.2%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">XRAY</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:55.0%;background:var(--blue)"></div></div><span class="pl-bar-val">159 <span class="pl-bar-pct">15.2%</span></span></div>
@@ -8341,6 +8342,7 @@ tr:hover td{background:#E6F4F7!important}
           <div class="pl-bar-row"><span class="pl-bar-lbl">PT</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:8.0%;background:var(--blue)"></div></div><span class="pl-bar-val">23 <span class="pl-bar-pct">2.2%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">EKG</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:6.6%;background:var(--blue)"></div></div><span class="pl-bar-val">19 <span class="pl-bar-pct">1.8%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">NM</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:5.5%;background:var(--blue)"></div></div><span class="pl-bar-val">16 <span class="pl-bar-pct">1.5%</span></span></div>
+        
         
         
         
@@ -8387,7 +8389,7 @@ tr:hover td{background:#E6F4F7!important}
         for (let d=1;d<=31;d++) {
           const data = RIS_DAILY[d] && RIS_DAILY[d].total>0 ? RIS_DAILY[d] : null;
           const cell = document.createElement('div');
-          const isToday = d===5;
+          const isToday = d===6;
           cell.style.cssText = ['border-radius:8px','padding:6px 2px','min-height:54px','display:flex',
             'flex-direction:column','align-items:center','justify-content:center','gap:3px',
             'transition:transform .1s, box-shadow .1s',
