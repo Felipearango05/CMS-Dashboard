@@ -8383,7 +8383,7 @@ tr:hover td{background:#E6F4F7!important}
           const tbody = document.getElementById('hdc-decday-detail-tbody');
           let activeDay = null;
           for (let i = 0; i < 1; i++) grid.appendChild(document.createElement('div'));
-          for (let d = 1; d <= -334; d++) {
+          for (let d = 1; d <= 31; d++) {
             const data = HDC_DAILY[d] && HDC_DAILY[d].total > 0 ? HDC_DAILY[d] : null;
             const cell = document.createElement('div');
             cell.style.cssText = ['border-radius:8px','padding:6px 2px','min-height:54px','display:flex',
@@ -8434,7 +8434,7 @@ tr:hover td{background:#E6F4F7!important}
             panel.style.display = 'block';
           }
           function pintar() {
-            for (let d = 1; d <= -334; d++) {
+            for (let d = 1; d <= 31; d++) {
               const c = document.getElementById('hdc-deccal-grid-' + d);
               if (!c) continue;
               const data = HDC_DAILY[d] && HDC_DAILY[d].total > 0;
