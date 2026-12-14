@@ -8774,18 +8774,20 @@ tr:hover td{background:#E6F4F7!important}
           
           
           
+          
           <div class="pl-bar-row"><span class="pl-bar-lbl">US</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:100.0%;background:var(--blue)"></div></div><span class="pl-bar-val">688 <span class="pl-bar-pct">29.0%</span></span></div>
-          <div class="pl-bar-row"><span class="pl-bar-lbl">XRAY</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:52.3%;background:var(--blue)"></div></div><span class="pl-bar-val">360 <span class="pl-bar-pct">15.2%</span></span></div>
+          <div class="pl-bar-row"><span class="pl-bar-lbl">XRAY</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:52.2%;background:var(--blue)"></div></div><span class="pl-bar-val">359 <span class="pl-bar-pct">15.1%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">MRI</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:49.1%;background:var(--blue)"></div></div><span class="pl-bar-val">338 <span class="pl-bar-pct">14.3%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">MG</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:40.6%;background:var(--blue)"></div></div><span class="pl-bar-val">279 <span class="pl-bar-pct">11.8%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">CT</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:40.1%;background:var(--blue)"></div></div><span class="pl-bar-val">276 <span class="pl-bar-pct">11.6%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">DEXA</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:12.4%;background:var(--blue)"></div></div><span class="pl-bar-val">85 <span class="pl-bar-pct">3.6%</span></span></div>
-          <div class="pl-bar-row"><span class="pl-bar-lbl">SL</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:12.2%;background:var(--blue)"></div></div><span class="pl-bar-val">84 <span class="pl-bar-pct">3.5%</span></span></div>
+          <div class="pl-bar-row"><span class="pl-bar-lbl">SL</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:12.4%;background:var(--blue)"></div></div><span class="pl-bar-val">85 <span class="pl-bar-pct">3.6%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">CP</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:11.2%;background:var(--blue)"></div></div><span class="pl-bar-val">77 <span class="pl-bar-pct">3.2%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">NCV</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:9.4%;background:var(--blue)"></div></div><span class="pl-bar-val">65 <span class="pl-bar-pct">2.7%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">PT</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:7.6%;background:var(--blue)"></div></div><span class="pl-bar-val">52 <span class="pl-bar-pct">2.2%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">EKG</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:5.2%;background:var(--blue)"></div></div><span class="pl-bar-val">36 <span class="pl-bar-pct">1.5%</span></span></div>
           <div class="pl-bar-row"><span class="pl-bar-lbl">NM</span><div class="pl-bar-track"><div class="pl-bar-fill" style="width:4.5%;background:var(--blue)"></div></div><span class="pl-bar-val">31 <span class="pl-bar-pct">1.3%</span></span></div>
+        
         
         
         
@@ -8836,16 +8838,16 @@ tr:hover td{background:#E6F4F7!important}
           7:{total:241,m:{US:76,CT:36,MRI:36,XRAY:34,MG:26,DEXA:12,SL:7,PT:4,CP:4,EKG:4,NM:2}},
           8:{total:255,m:{US:67,XRAY:50,MRI:31,MG:24,CT:21,NCV:21,DEXA:13,SL:10,CP:7,PT:7,EKG:2,NM:2}},
           9:{total:253,m:{US:75,XRAY:39,MRI:34,CT:34,MG:24,NCV:15,DEXA:14,SL:7,CP:6,EKG:3,NM:2}},
-          10:{total:215,m:{US:71,MRI:30,CT:29,MG:29,XRAY:21,CP:8,DEXA:8,SL:7,PT:6,EKG:4,NM:2}},
+          10:{total:214,m:{US:71,MRI:30,CT:29,MG:29,XRAY:20,CP:8,DEXA:8,SL:7,PT:6,EKG:4,NM:2}},
           11:{total:237,m:{US:67,XRAY:41,MRI:31,CT:28,MG:21,SL:11,DEXA:9,CP:8,PT:8,NM:5,NCV:4,EKG:4}},
-          12:{total:125,m:{US:44,MG:21,MRI:17,XRAY:16,CT:10,CP:8,PT:4,SL:3,NM:2}}};
+          12:{total:126,m:{US:44,MG:21,MRI:17,XRAY:16,CT:10,CP:8,PT:4,SL:4,NM:2}}};
         const grid = document.getElementById('ris-12cal-grid');
         let activeDay = null;
         for (let i=0;i<1;i++) grid.appendChild(document.createElement('div'));
         for (let d=1;d<=31;d++) {
           const data = RIS_DAILY[d] && RIS_DAILY[d].total>0 ? RIS_DAILY[d] : null;
           const cell = document.createElement('div');
-          const isToday = d===12;
+          const isToday = d===13;
           cell.style.cssText = ['border-radius:8px','padding:6px 2px','min-height:54px','display:flex',
             'flex-direction:column','align-items:center','justify-content:center','gap:3px',
             'transition:transform .1s, box-shadow .1s',
